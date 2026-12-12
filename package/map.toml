@@ -1,0 +1,6 @@
+[map]
+title = "Entrop"
+scene = "maps/entrop.glb"
+modes = ["race", "freeride"]
+intro = "spawn"
+lighting = "ssx:lighting/dawn_lighting"

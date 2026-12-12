@@ -1,20 +1,15 @@
-# The listing on projavalanche.com/mods: what the browser shows that the package cannot say.
-# Title, authors, type, version and what the mod contains come from package/resource.toml.
-# Rules: https://projavalanche.com/mods/publish/
-
 format = 1
-summary = "Say in one line what your mod does. Elise's board in neon stripes is the template's example."
-categories = ["cosmetic"]
+summary = "Race or freeride down 5.4 km of banked turns, grind rails and cedar bowls beneath a mountain railway."
+categories = ["competitive", "fun"]
 
 [gallery]
 icon = "media/icon.png"
-images = []
-# images = [
-#   { file = "media/mount-eddie.jpg", caption = "On Mount Eddie at dusk" },
-# ]
-
-[links]
-# issues = "https://github.com/you/your-mod/issues"   # default: this repository's issues
-# discord = "https://discord.gg/your-invite"
-# donate = "https://ko-fi.com/you"
-# wiki = "https://github.com/you/your-mod/wiki"
+images = [
+  { file = "media/viaduct.png", caption = "The centre jump beneath the freight train" },
+  { file = "media/summit.png", caption = "The summit gate at first light" },
+  { file = "media/first-air.png", caption = "Over the first lip into the opening left" },
+  { file = "media/bend.png", caption = "A red grind rail leading into the first banked turn" },
+  { file = "media/switchbacks.png", caption = "Following the chevrons through the switchbacks" },
+  { file = "media/cedars.png", caption = "The lower cedar bowls" },
+  { file = "media/finish.png", caption = "The last pitch into Signal Village" },
+]

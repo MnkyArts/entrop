@@ -1,21 +1,29 @@
-# Entrop
+# Entrop · Signal Pass
 
-Say here what your mod does, in a few sentences, for players. This file is your mod's page on
-[projavalanche.com/mods](https://projavalanche.com/mods/): a page with about 100 words or a gallery picture also
-appears in search engines.
+**Race / Freeride** · 5.4 km · 3,716 m vertical · 10 start slots
 
-Right now it holds the template's example: Elise's first board painted with neon green stripes.
+Drop through the summit gate at dawn and set up for a sweeping left. The first turn gives you a choice: hold the bank for speed or take the red pipe across the slope. Further down, a freight train marks the steepest part of the course.
+
+![A rider flips off the centre jump towards the stone railway viaduct](media/viaduct.png)
 
 ## Install
 
-1. Download `entrop-<version>.zip` from the [latest release](https://github.com/MnkyArts/entrop/releases/latest).
-2. In the Project Avalanche launcher, open **CONTENT**, then **Mods**, and choose **Install .zip…**.
-3. Start the game. The mod is switched on and loads at the start.
+1. Download **entrop-1.1.0.zip** from [Releases](https://github.com/MnkyArts/entrop/releases/latest). Choose the named mod ZIP, not the source code.
+2. In the Project Avalanche launcher, open **Content → Mods → Install .zip…** and select it. Replace the old Entrop if prompted.
+3. Enable the map and start the game. Choose **Maps → Entrop → Race** or **Freeride**.
 
-## What it changes
+No DLC or other mods required. Entrop adds a new course without replacing any of the original drops.
 
-- Replaces the texture of Elise's first board.
+## Pick a line
 
-## Licence
+- **At the railway**, aim for the middle arch off the centre jump, or grind the pipe on your right to enter the side arch.
+- **In the cedar bowls**, watch the blue chevrons. The inside line cuts past the rocks; the wider line sets you up for the next orange takeoff flags.
+- **Above the village**, take the last big jump down the middle or the rail on your left. Save enough room for two turns before the chequered gate.
 
-MIT, see [LICENSE](LICENSE). Questions and bugs: [open an issue](https://github.com/MnkyArts/entrop/issues).
+There are **12 jumps, 11 rails and 33 checkpoints**. The checkpoints span the valley, so passing outside a cyan flag still counts.
+
+![The lower cedar bowls with the alpine skyline beyond](media/cedars.png)
+
+[Summit](media/summit.png) · [First jump](media/first-air.png) · [Banked turn](media/bend.png) · [Switchbacks](media/switchbacks.png) · [Village finish](media/finish.png)
+
+**Server map ID:** `entrop:map/entrop` · [Report a problem](https://github.com/MnkyArts/entrop/issues) · [MIT licence](LICENSE)

@@ -1,0 +1,21 @@
+# Entrop 1.1 · Signal Pass
+
+Install `entrop-1.1.0.zip` in Project Avalanche under **Content → Mods**.
+Replace the earlier Entrop if prompted. Enable the package, then select
+**Maps → Entrop → Race** or **Freeride**. No DLC or other mods required.
+
+**Map ID** `entrop:map/entrop` · **10 slots** · **3,716 m vertical**
+
+- **Summit:** The pitch steepens immediately. Set up for a sweeping left as
+  you clear the first jump. Orange flags mark takeoffs, red pipes are grind
+  lines, and the blue chevrons point into each major turn.
+- **Freight crossing:** Go straight over the centre kicker or use the red
+  rail on rider's right to approach the side arch. The steepest chute
+  starts just past the stone viaduct.
+- **Cedar bowls:** Follow the camber from shoulder to shoulder. Cut inside
+  the tree islands for speed or take a wider line to the offset kickers.
+- **Signal village:** Stay in the middle for the last big jump or take the
+  left rail. Two more turns lead to the chequered gate between the cabins.
+
+All 33 timing gates span the valley. The cyan flags are visual guides, not
+mandatory slalom poles.
