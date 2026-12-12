@@ -1,7 +1,7 @@
 [resource]
 name = "entrop"
 authors = ["MnkyArts"]
-version = "1.2.1"
+version = "1.2.2"
 title = "Entrop"
 description = "Chase the signal from the summit through the cedar valley to the finish at the old rail village."
 api = 2

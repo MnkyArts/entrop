@@ -1,8 +1,8 @@
-# Entrop 1.2.1 · Signal Pass
+# Entrop 1.2.2 · Signal Pass
 
-**1.2.1 · Map music.** The theme now uses a smaller stereo Ogg Vorbis file. “Signal Run” opens your first Race or Freeride on Entrop each game session. The usual game audio returns when the song ends. Requires API 2 and client scripts. To skip the opener, turn off **Play map theme on first ride each session** in this map’s mod settings.
+**1.2.2 · Map music.** The theme now uses a smaller stereo Ogg Vorbis file. “Signal Run” by MnkyArts opens your first Race or Freeride on Entrop each game session. The usual game audio returns when the song ends. Requires API 2 and client scripts. To skip the opener, turn off **Play map theme on first ride each session** in this map’s mod settings.
 
-Install `entrop-1.2.1.zip` in Project Avalanche under **Content → Mods**.
+Install `entrop-1.2.2.zip` in Project Avalanche under **Content → Mods**.
 Replace the earlier Entrop if prompted. Enable the package, then select
 **Maps → Entrop → Race** or **Freeride**. No DLC or other mods required.
 
