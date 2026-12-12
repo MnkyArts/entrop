@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024" width="1024" height="1024">
   <title>Entrop</title>
-  <rect width="1024" height="1024" fill="#fff3d4"/>
+  <rect width="1024" height="1024" fill="#f4f5f2"/>
   <!-- Custom display lettering, outlined so it renders without fonts. -->
-  <g id="title" fill="#092f35" fill-rule="evenodd" transform="matrix(1.98222 0 -0.24 1.94 78 54)">
+  <g id="title" fill="#1b2c25" fill-rule="evenodd" transform="matrix(1.98222 0 -0.24 1.94 78 54)">
     <path transform="translate(0)" d="M0 0H60V21H24V39H55V59H24V79H60V100H0Z"/>
     <path transform="translate(67)" d="M0 0H24L51 53V0H74V100H51L23 45V100H0Z"/>
     <path transform="translate(148)" d="M0 0H68V22H47V100H21V22H0Z"/>
@@ -12,28 +12,28 @@
   </g>
   <defs>
     <pattern id="screen" width="10" height="10" patternUnits="userSpaceOnUse">
-      <path fill="#092f35" d="M0 0H4V4H0ZM5 5H9V9H5Z"/>
+      <path fill="#1b2c25" d="M0 0H4V4H0ZM5 5H9V9H5Z"/>
     </pattern>
     <path id="fir" d="M0 0L-9 42 -5 39 -19 78 -10 73 -30 121 -13 110 -39 161 -23 154 -48 198 -26 192 -54 227 -8 216 -6 250H7L8 216 55 228 33 197 42 200 18 153 38 165 14 114 28 122 9 73 19 80 6 39 10 43Z"/>
-    <g id="truck" fill="#092f35">
+    <g id="truck" fill="#1b2c25">
       <path d="M-39 -18H39V-8H-39Z"/>
       <circle cx="-24" cy="-10" r="10"/><circle cx="24" cy="-10" r="10"/>
     </g>
     <g id="car">
-      <path fill="#ed4b25" d="M0 -119H256V-29H0Z"/>
-      <path fill="#092f35" d="M-4 -126H260V-116H-4ZM0 -33H256V-18H0ZM256 -28H270V-22H256Z"/>
-      <path fill="none" stroke="#a83122" stroke-width="6" d="M13 -110V-42M39 -110V-42M65 -110V-42M191 -110V-42M217 -110V-42M243 -110V-42M87 -36V-108H169V-36"/>
-      <path fill="#fff3d4" d="M100 -87H153V-80H100ZM100 -74H135V-67H100Z"/>
+      <path fill="#c94235" d="M0 -119H256V-29H0Z"/>
+      <path fill="#1b2c25" d="M-4 -126H260V-116H-4ZM0 -33H256V-18H0ZM256 -28H270V-22H256Z"/>
+      <path fill="none" stroke="#812c29" stroke-width="6" d="M13 -110V-42M39 -110V-42M65 -110V-42M191 -110V-42M217 -110V-42M243 -110V-42M87 -36V-108H169V-36"/>
+      <path fill="#f4f5f2" d="M100 -87H153V-80H100ZM100 -74H135V-67H100Z"/>
       <use xlink:href="#truck" x="48"/><use xlink:href="#truck" x="208"/>
     </g>
   </defs>
   <!-- Cut snowfields and a band of distant firs. -->
-  <path fill="#81c6b7" d="M0 349L92 397 150 369 223 420 268 398 365 470 518 538 685 442 778 461 930 346 1024 312V1024H0Z"/>
-  <path fill="#188183" d="M0 505L64 536 143 457 165 462 256 361 288 373 345 307 382 337 405 326 526 427 578 439 635 485 790 544 1024 377V1024H0Z"/>
-  <path fill="#fff3d4" d="M145 458L255 358 285 370 345 304 380 333 405 322 526 427 467 402 422 372 455 418 390 362 371 363 345 326 311 424 310 395 243 461 263 397 224 414 247 379 163 472Z"/>
-  <path fill="#81c6b7" d="M0 561L141 509 194 520 254 499 360 526 501 504 636 575 833 509 1024 583V1024H0Z"/>
-  <path fill="#fff3d4" d="M0 630L267 575 641 713 783 667 1024 594V1024H0Z"/>
-  <g fill="#188183">
+  <path fill="#b4c1b2" d="M0 349L92 397 150 369 223 420 268 398 365 470 518 538 685 442 778 461 930 346 1024 312V1024H0Z"/>
+  <path fill="#627963" d="M0 505L64 536 143 457 165 462 256 361 288 373 345 307 382 337 405 326 526 427 578 439 635 485 790 544 1024 377V1024H0Z"/>
+  <path fill="#f4f5f2" d="M145 458L255 358 285 370 345 304 380 333 405 322 526 427 467 402 422 372 455 418 390 362 371 363 345 326 311 424 310 395 243 461 263 397 224 414 247 379 163 472Z"/>
+  <path fill="#b4c1b2" d="M0 561L141 509 194 520 254 499 360 526 501 504 636 575 833 509 1024 583V1024H0Z"/>
+  <path fill="#f4f5f2" d="M0 630L267 575 641 713 783 667 1024 594V1024H0Z"/>
+  <g fill="#627963">
     <use xlink:href="#fir" transform="translate(-14 630) scale(0.60)"/>
     <use xlink:href="#fir" transform="translate(14 603) scale(0.75)"/>
     <use xlink:href="#fir" transform="translate(42 689) scale(0.39)"/>
@@ -74,26 +74,26 @@
     <use xlink:href="#fir" transform="translate(1022 669) scale(0.42)"/>
     <use xlink:href="#fir" transform="translate(1050 584) scale(0.80)"/>
   </g>
-  <path fill="#188183" d="M0 779L295 800 472 876 679 822 1024 731V1024H0Z"/>
-  <path fill="#fff3d4" d="M0 865Q310 928 559 979L1024 825V1024H0Z"/>
+  <path fill="#627963" d="M0 779L295 800 472 876 679 822 1024 731V1024H0Z"/>
+  <path fill="#f4f5f2" d="M0 865Q310 928 559 979L1024 825V1024H0Z"/>
   <!-- One continuous grade for the rolling stock and bridge. -->
   <g transform="matrix(1 -.176 0 1 0 708)">
     <use xlink:href="#car" x="-185"/><use xlink:href="#car" x="85"/><use xlink:href="#car" x="355"/>
     <g transform="translate(625)">
-      <path fill="none" stroke="#092f35" stroke-width="7" d="M88 -143L57 -176 134 -203H83H165"/>
-      <path fill="#ed4b25" d="M0 -139H234L276 -87 299 -73V-24H0Z"/>
-      <path fill="#092f35" d="M-5 -149H237L246 -136H-5ZM200 -127H231L263 -87H200ZM140 -127H186V-87H140ZM18 -120H119V-111H18ZM18 -104H119V-95H18ZM18 -88H119V-79H18ZM0 -32H306V-17H0ZM281 -17H296L310 -2H279Z"/>
-      <path fill="#fff3d4" d="M0 -67H216L230 -53H0ZM271 -70H299V-56H275Z"/>
+      <path fill="none" stroke="#1b2c25" stroke-width="7" d="M88 -143L57 -176 134 -203H83H165"/>
+      <path fill="#c94235" d="M0 -139H234L276 -87 299 -73V-24H0Z"/>
+      <path fill="#1b2c25" d="M-5 -149H237L246 -136H-5ZM200 -127H231L263 -87H200ZM140 -127H186V-87H140ZM18 -120H119V-111H18ZM18 -104H119V-95H18ZM18 -88H119V-79H18ZM0 -32H306V-17H0ZM281 -17H296L310 -2H279Z"/>
+      <path fill="#f4f5f2" d="M0 -67H216L230 -53H0ZM271 -70H299V-56H275Z"/>
       <use xlink:href="#truck" x="51"/><use xlink:href="#truck" x="236"/>
     </g>
-    <path fill="#092f35" d="M0 0H1024V21H0Z"/>
-    <path fill="#fff3d4" d="M0 15H1024V28H0Z"/>
-    <path fill="#092f35" d="M0 27H1024V600H855V279C855 25 379 25 379 279V600H247V279Q247 103 38 103H0Z"/>
-    <path fill="#188183" d="M0 27H1024V600H907V275C907 -16 357 -16 357 275V600H278V276Q278 76 41 76H0Z"/>
+    <path fill="#1b2c25" d="M0 0H1024V21H0Z"/>
+    <path fill="#f4f5f2" d="M0 15H1024V28H0Z"/>
+    <path fill="#1b2c25" d="M0 27H1024V600H855V279C855 25 379 25 379 279V600H247V279Q247 103 38 103H0Z"/>
+    <path fill="#627963" d="M0 27H1024V600H907V275C907 -16 357 -16 357 275V600H278V276Q278 76 41 76H0Z"/>
     <path fill="url(#screen)" d="M0 43H1024V600H950V277C950 -41 342 -41 342 278V600H300V278Q300 58 41 58H0Z"/>
-    <path fill="#092f35" d="M0 27H1024V43H0Z"/>
+    <path fill="#1b2c25" d="M0 27H1024V43H0Z"/>
   </g>
-  <g fill="#092f35">
+  <g fill="#1b2c25">
     <use xlink:href="#fir" transform="translate(4 312) scale(2.75 3.43)"/>
     <use xlink:href="#fir" transform="translate(151 543) scale(1.64 2.45)"/>
     <use xlink:href="#fir" transform="translate(250 817) scale(1.24)"/>
