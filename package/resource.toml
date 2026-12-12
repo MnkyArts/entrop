@@ -1,11 +1,21 @@
 [resource]
 name = "entrop"
 authors = ["MnkyArts"]
-version = "1.1.1"
+version = "1.2.1"
 title = "Entrop"
 description = "Chase the signal from the summit through the cedar valley to the finish at the old rail village."
-api = 1
+api = 2
 type = "map"
 
 [add]
 "map/entrop" = "map.toml"
+"music/theme" = "music.toml"
+
+[scripts]
+client = ["client/opener.luau"]
+
+[settings]
+play_opener = true
+
+[settings.ui]
+play_opener = { kind = "toggle", label = "Play map theme on first ride each session" }
