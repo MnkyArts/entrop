@@ -3,7 +3,7 @@ summary = "Race or freeride down 5.4 km of banked turns, grind rails and cedar b
 categories = ["competitive", "fun"]
 
 [gallery]
-icon = "media/icon.png"
+icon = "media/entrop.png"
 images = [
   { file = "media/viaduct.png", caption = "The centre jump beneath the freight train" },
   { file = "media/summit.png", caption = "The summit gate at first light" },

@@ -1,3 +1,5 @@
+<img src="media/entrop.png" width="148" align="right" alt="Entrop: the freight viaduct">
+
 # Entrop · Signal Pass
 
 **Race / Freeride** · 5.4 km · 3,716 m vertical · 10 start slots
