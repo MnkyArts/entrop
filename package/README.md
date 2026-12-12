@@ -1,6 +1,6 @@
-# Entrop 1.1 · Signal Pass
+# Entrop 1.1.1 · Signal Pass
 
-Install `entrop-1.1.0.zip` in Project Avalanche under **Content → Mods**.
+Install `entrop-1.1.1.zip` in Project Avalanche under **Content → Mods**.
 Replace the earlier Entrop if prompted. Enable the package, then select
 **Maps → Entrop → Race** or **Freeride**. No DLC or other mods required.
 
@@ -19,3 +19,5 @@ Replace the earlier Entrop if prompted. Enable the package, then select
 
 All 33 timing gates span the valley. The cyan flags are visual guides, not
 mandatory slalom poles.
+
+**1.1.1 · Wingsuits and collisions.** The timing gates now cover straight glides across bends and extend above the summit. Fly over the finish arch or ride through it. Added solid collision shapes for tree trunks, rocks, the viaduct, trains, cabins and rigid signs.

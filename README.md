@@ -6,9 +6,11 @@ Drop through the summit gate at dawn and set up for a sweeping left. The first t
 
 ![A rider flips off the centre jump towards the stone railway viaduct](media/viaduct.png)
 
+**1.1.1 · Wingsuits and collisions.** The timing gates now cover straight glides across bends and extend above the summit. Fly over the finish arch or ride through it. Added solid collision shapes for tree trunks, rocks, the viaduct, trains, cabins and rigid signs.
+
 ## Install
 
-1. Download **entrop-1.1.0.zip** from [Releases](https://github.com/MnkyArts/entrop/releases/latest). Choose the named mod ZIP, not the source code.
+1. Download **entrop-1.1.1.zip** from [Releases](https://github.com/MnkyArts/entrop/releases/latest). Choose the named mod ZIP, not the source code.
 2. In the Project Avalanche launcher, open **Content → Mods → Install .zip…** and select it. Replace the old Entrop if prompted.
 3. Enable the map and start the game. Choose **Maps → Entrop → Race** or **Freeride**.
 
