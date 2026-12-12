@@ -1,8 +1,10 @@
-<img src="media/entrop.png" width="148" align="right" alt="Entrop: the freight viaduct">
-
 # Entrop · Signal Pass
 
-**Race / Freeride** · 5.4 km · 3,716 m vertical · 10 start slots
+[![A brick-red freight train crossing the viaduct above the firs](media/entrop-cover.png)](media/entrop.png)
+
+**Race & Freeride · 5.4 km · 3,716 m vertical · 10 start slots**
+
+[Download entrop-1.1.1.zip](https://github.com/MnkyArts/entrop/releases/download/v1.1.1/entrop-1.1.1.zip) · [Install](#install) · [Pick a line](#pick-a-line)
 
 Drop through the summit gate at dawn and set up for a sweeping left. The first turn gives you a choice: hold the bank for speed or take the red pipe across the slope. Further down, a freight train marks the steepest part of the course.
 
