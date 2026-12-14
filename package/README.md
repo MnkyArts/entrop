@@ -1,4 +1,4 @@
-# Entrop 1.2.2 · Signal Pass
+# Entrop 1.3.0 · Signal Pass
 
 **1.2.2 · Map music.** The theme now uses a smaller stereo Ogg Vorbis file. “Signal Run” by MnkyArts opens your first Race or Freeride on Entrop each game session. The usual game audio returns when the song ends. Requires API 2 and client scripts. To skip the opener, turn off **Play map theme on first ride each session** in this map’s mod settings.
 
@@ -23,3 +23,9 @@ All 33 timing gates span the valley. The cyan flags are visual guides, not
 mandatory slalom poles.
 
 **1.1.1 · Wingsuits and collisions.** The timing gates now cover straight glides across bends and extend above the summit. Fly over the finish arch or ride through it. Added solid collision shapes for tree trunks, rocks, the viaduct, trains, cabins and rigid signs.
+
+## 1.3.0 · Performance edition
+
+Static collision is grouped by area. Install instead of the previous version, not alongside it. Match versions for multiplayer.
+
+Course signs use three levels of detail. Distant snow uses fewer triangles. Distant trees are drawn in groups; nearby trees keep their original models. The opening song and game modes are unchanged.

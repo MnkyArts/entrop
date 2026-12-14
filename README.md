@@ -4,7 +4,7 @@
 
 **Race & Freeride · 5.4 km · 3,716 m vertical · 10 start slots**
 
-[Download entrop-1.2.2.zip](https://github.com/MnkyArts/entrop/releases/download/v1.2.2/entrop-1.2.2.zip) · [Install](#install) · [Pick a line](#pick-a-line)
+[Download entrop-1.3.0.zip](https://github.com/MnkyArts/entrop/releases/download/v1.3.0/entrop-1.3.0.zip) · [Install](#install) · [Pick a line](#pick-a-line)
 
 Drop through the summit gate at dawn and set up for a sweeping left. The first turn gives you a choice: hold the bank for speed or take the red pipe across the slope. Further down, a freight train marks the steepest part of the course.
 
@@ -12,15 +12,21 @@ Drop through the summit gate at dawn and set up for a sweeping left. The first t
 
 **1.1.1 · Wingsuits and collisions.** The timing gates now cover straight glides across bends and extend above the summit. Fly over the finish arch or ride through it. Added solid collision shapes for tree trunks, rocks, the viaduct, trains, cabins and rigid signs.
 
+## Performance update · 1.3.0
+
+The valley now draws 539 distant trees in 29 groups. Course signs switch between three levels of detail, and the remote slopes use fewer triangles. Scenery collision is grouped by area. The viaduct, rails, timing gates and soundtrack are unchanged.
+
+Replace your previous copy rather than installing both. For multiplayer, use the same map version as the server.
+
 ## Soundtrack
 
 **Signal Run** by MnkyArts plays once on your first Entrop run each game session, in Race or Freeride. When the song ends, the game's usual audio returns. The track is bundled as 48 kHz stereo Ogg Vorbis.
 
-Version 1.2.2 requires Project Avalanche API 2. Allow client scripts for the opener. To skip it, turn off **Play map theme on first ride each session** under **Options → Mods → Entrop**.
+Version 1.3.0 requires Project Avalanche API 2. Allow client scripts for the opener. To skip it, turn off **Play map theme on first ride each session** under **Options → Mods → Entrop**.
 
 ## Install
 
-1. Download **entrop-1.2.2.zip** from [Releases](https://github.com/MnkyArts/entrop/releases/latest). Choose the named mod ZIP, not the source code.
+1. Download **entrop-1.3.0.zip** from [Releases](https://github.com/MnkyArts/entrop/releases/latest). Choose the named mod ZIP, not the source code.
 2. In the Project Avalanche launcher, open **Content → Mods → Install .zip…** and select it. Replace the old Entrop if prompted.
 3. Enable the map and start the game. Choose **Maps → Entrop → Race** or **Freeride**.
 

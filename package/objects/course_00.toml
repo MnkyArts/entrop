@@ -1,0 +1,3 @@
+model = "entrop:model/course_00"
+lod_thresholds = [0.3533802, 0.1769879, 0.0]
+collision = "none"
